@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      :root {
+        --bg: rgb(255, 193, 193);
+        --padding: 30px;
+        --bgs: rgb(150, 200, 200);
+        --border: 2px solid white;
+        --color: #333;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bgs);
+        height: 100vh;
+        width: 100%;
+        color: var(--color);
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      header {
+        background-color: var(--bg);
+        margin: 0 auto;
+        height: 15vh;
+        position: sticky;
+        width: 100%;
+      }
+
+      nav {
+        width: 100%;
+        height: 15vh;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+      }
+
+      nav ul {
+        display: flex;
+        width: 100%;
+        justify-content: space-evenly;
+        list-style: none;
+      }
+
+      a {
+        text-decoration: none;
+        color: var(--color);
+        transition: background-color 0.2s ease, padding 0.2s ease;
+        font-size: 32px;
+      }
+
+      a:hover {
+        background-color: rgba(250, 138, 123, 0.7);
+        padding: var(--padding);
+      }
+
+      .layout1 {
+        display: flex;
+        height: 85vh;
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .layout2 {
+        margin-left: 80px;
+      }
+
+      .artikel {
+        font-size: 20px;
+      }
+
+      .portofolio {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .kumpulan-portofolio {
+        background-color: var(--bg);
+        height: 150px;
+        width: 150px;
+        margin: 20px;
+        border-radius: var(--padding);
+        border: var(--border);
+      }
+
+      section {
+        height: 85vh;
+        display: flex;
+        width: 50%;
+        align-items: flex-start;
+        justify-content: center;
+        padding-top: 20px;
+      }
+
+      .skills {
+        height: 250px;
+        width: 500px;
+      }
+
+      .skills h2 {
+        font-size: 30px;
+        text-align: center;
+      }
+
+      .skills ul {
+        list-style: none;
+      }
+
+      .unlist li {
+        margin: 30px;
+        font-size: 24px;
+        width: 400px;
+        height: 50px;
+        line-height: 50px;
+        text-align: center;
+        background-color: var(--bg);
+        border-radius: var(--padding);
+      }
+      @media (max-width: 768px) {
+        .layout1 {
+          flex-direction: column;
+          height: auto;
+          padding: 20px;
+        }
+
+        .layout2 {
+          margin-left: 0;
+          text-align: center;
+        }
+
+        .portofolio {
+          grid-template-columns: repeat(2, 1fr);
+          justify-items: center;
+        }
+
+        .kumpulan-portofolio {
+          width: 120px;
+          height: 120px;
+        }
+
+        section {
+          width: 100%;
+          justify-content: center;
+          align-items: center;
+          padding-top: 0;
+        }
+
+        .skills {
+          width: 100%;
+          max-width: 400px;
+        }
+
+        .unlist li {
+          width: 100%;
+          max-width: 300px;
+          font-size: 20px;
+        }
+
+        nav ul {
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+        }
+
+        nav {
+          height: auto;
+          padding: 10px 0;
+        }
+
+        a {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="layout1">
+      <article class="artikel1">
+        <div class="layout2">
+          <h1>Ini Kumpulan Portofolioku</h1>
+        </div>
+        <div class="portofolio">
+          <div class="kumpulan-portofolio"></div>
+          <div class="kumpulan-portofolio"></div>
+          <div class="kumpulan-portofolio"></div>
+          <div class="kumpulan-portofolio"></div>
+          <div class="kumpulan-portofolio"></div>
+          <div class="kumpulan-portofolio"></div>
+        </div>
+      </article>
+      <section>
+        <div class="skills">
+          <h2>Skillku</h2>
+          <ul class="unlist">
+            <li>HTML & CSS ⭐⭐⭐⭐</li>
+            <li>JavaScript ⭐⭐</li>
+            <li>Typing 10 jari ⭐⭐⭐</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
